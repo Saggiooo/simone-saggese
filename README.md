@@ -7,14 +7,14 @@ Building web apps, automation tools and SaaS products that (hopefully) don't bre
 
 ## 🧠 What I'm Building
 
-- 🛡️ **FormGate AI** — AI-powered form protection against spam, bots & low-quality leads
-     see more: https://formgate.it
-- 🧩 **Organizr Personal Hub** — App for life tracking (workout, diet, habits, finance)
-     see more: https://organizr.it
-- 🗓️ **WonderBooking** — Booking SaaS with payments, automations & integrations
-     see more: https://wonderbooking.it
-- 🌐 **Client Projects @ WonderWeb** — Websites, e-commerce, SEO & ads
-     see more: https://wonder-web.it
+- 🛡️ **FormGate AI** — AI-powered form protection against spam, bots & low-quality leads.
+     See more: https://formgate.it
+- 🧩 **Organizr Personal Hub** — App for life tracking (workout, diet, habits, finance).
+     See more: https://organizr.it
+- 🗓️ **WonderBooking** — Booking SaaS with payments, automations & integrations.
+     See more: https://wonderbooking.it
+- 🌐 **Client Projects @ WonderWeb** — Websites, e-commerce, SEO & ads.
+     See more: https://wonder-web.it
   
 ---
 
