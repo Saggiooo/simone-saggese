@@ -1,17 +1,20 @@
-# 👋 Simone (Simo)
+# 👋 Simone (Saggio)
 
 🚀 Web Developer @ WonderWeb | ⚡ Engineering Student  
-
 Building web apps, automation tools and SaaS products that (hopefully) don't break in production.
 
 ---
 
 ## 🧠 What I'm Building
 
-- ⚙️ **WonderBooking** — Booking SaaS with payments, automations & integrations  
-- 🧩 **Personal Hub App** — All-in-one system for life tracking (workout, diet, habits, finance)  
+- 🛡️ **FormGate AI** — AI-powered form protection against spam, bots & low-quality leads
+     see more: https://formgate.it
+- 🧩 **Organizr Personal Hub** — App for life tracking (workout, diet, habits, finance)
+     see more: https://organizr.it
+- 🗓️ **WonderBooking** — Booking SaaS with payments, automations & integrations
+     see more: https://wonderbooking.it  
 - 🌐 **Client Projects @ WonderWeb** — Websites, e-commerce, SEO & ads  
-
+     see more: https://wonder-web.it  
 ---
 
 ## 🛠 Tech Stack
@@ -29,6 +32,9 @@ Node.js • Docker • MySQL • Nginx
 Stripe • Google APIs • Cloudflare  
 Lemon Squeezy • Google Search Console • Google Ads  
 Meta Business Suite • Google Tag Manager • Brevo • Docker
+
+**AI Engineering & Automation**
+Claude Code • Codex • OpenAI API • Anthropic API
 
 ## 📫 Connect
 
