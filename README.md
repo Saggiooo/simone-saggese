@@ -3,8 +3,8 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Simone%20Saggese%20(Saggio)%20%F0%9F%91%8B&fontSize=46&fontColor=ffffff&fontAlignY=35&desc=Developer%20at%20WonderWeb%20%7C%20Engineering%20Student&descAlignY=58&descSize=18" alt="header" />
 
 <p>
-  <a href="https://wonder-web.it"><img src="https://img.shields.io/badge/Website-wonder--web.it-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="website" /></a>
-  <a href="https://wonder-web.it/simone"><img src="https://img.shields.io/badge/About%20Me-Portfolio-6366F1?style=for-the-badge&logo=aboutdotme&logoColor=white" alt="about" /></a>
+  <a href="https://wonder-web.it/en/"><img src="https://img.shields.io/badge/Website-wonder--web.it-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="website" /></a>
+  <a href="https://wonder-web.it/en/simone/"><img src="https://img.shields.io/badge/About%20Me-Portfolio-6366F1?style=for-the-badge&logo=aboutdotme&logoColor=white" alt="about" /></a>
   <a href="mailto:simone@wonder-web.it"><img src="https://img.shields.io/badge/Email-simone@wonder--web.it-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="email" /></a>
   <a href="https://www.linkedin.com/in/simone-saggese/"><img src="https://img.shields.io/badge/LinkedIn-Simone%20Saggese-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSJ3aGl0ZSIgdmlld0JveD0iMCAwIDI0IDI0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D" alt="linkedin" /></a>
 </p>
@@ -19,10 +19,10 @@
 
 | Project | Domain | Description | Link |
 | :--- | :---: | :--- | :---: |
-| 🛡️ **FormGate AI** | AI / Anti-Spam | AI-powered form protection against **spam, bots & low-quality leads**. Drop-in script, scoring engine, dashboard. | [formgate.it](https://formgate.it) |
+| 🛡️ **FormGate AI** | AI / Anti-Spam | AI-powered form protection against **spam, bots & low-quality leads**. Drop-in script, scoring engine, dashboard. | [formgate.it](https://formgate.it/en/) |
 | 🧩 **Organizr** | AI-Powered App | All-in-one **life tracking hub** — workout, diet, habits and finance. **Insert, organize and analyze your data with AI**. | [organizr.it](https://organizr.it)<br/>[<img src="https://img.shields.io/badge/App%20Store-0D96F6?style=flat&logo=appstore&logoColor=white" alt="App Store" />](https://apps.apple.com/us/app/organizr-life-planner/id6790398372) |
 | 🗓️ **WonderBooking** | Booking SaaS | Booking platform with **payments, automations & third-party integrations**. | [wonderbooking.it](https://wonderbooking.it) |
-| 🌐 **WonderWeb** | Agency / Web | Client work: **websites, e-commerce, SEO & paid ads** end-to-end. | [wonder-web.it](https://wonder-web.it) |
+| 🌐 **WonderWeb** | Agency / Web | Client work: **websites, e-commerce, SEO & paid ads** end-to-end. | [wonder-web.it](https://wonder-web.it/en/) |
 
 </div>
 
@@ -109,7 +109,7 @@
 
 ### 📫 Let's connect
 
-<a href="https://wonder-web.it"><img src="https://img.shields.io/badge/wonder--web.it-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://wonder-web.it/en/"><img src="https://img.shields.io/badge/wonder--web.it-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 <a href="mailto:simone@wonder-web.it"><img src="https://img.shields.io/badge/simone@wonder--web.it-EA4335?style=for-the-badge&logo=maildotru&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/simone-saggese/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSJ3aGl0ZSIgdmlld0JveD0iMCAwIDI0IDI0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D" /></a>
 
